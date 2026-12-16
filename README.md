@@ -2,6 +2,9 @@
 
 An antique-style, personalized December calendar for Dennis, Christine, Gabriel, Chloe, and Marielle. Each calendar uses the person's local timezone, and doors can only be opened by clicking on or after that local December day. Open doors can be clicked again to put them back. Dennis, Christine, and Gabriel use `America/New_York`; Chloe and Marielle use `Europe/London`.
 
+<img width="1196" height="959" alt="image" src="https://github.com/user-attachments/assets/af3f9fff-8655-4b15-9735-5d0e239c68da" />
+
+
 ## Start
 
 1. Copy `.env.example` to `.env` and set a strong, private `ADMIN_PASSWORD` and `SESSION_SECRET`. The app reads `.env` itself as well as Docker Compose's `env_file`.
